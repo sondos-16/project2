@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.parent{
+    margin:120px 0px;
+    display: grid;
+    grid-template-columns: repeat(4,315px);
+    grid-template-rows:repeat(3,120px);
+    gap: 30px;
+    grid-template-areas: "child1 child1 child2 child3" 
+              "child1 child1 child4 child5"
+              "child1 child1 child6 child7";
+}
+.child1{
+    grid-area:child1 ;
+    padding: 80px 60px;
+}
+.child1 p{
+    margin: 20px 0px;
+}
+.child2{
+    grid-area:child2 ;
+    border: solid rgb(129, 129, 129) 1px;
+    border-radius: 10px;
+        padding: 20px 10px;
+}
+.child3{
+    grid-area:child3 ;
+     border: solid rgb(99, 99, 99) 1px;
+    border-radius: 10px;
+        padding: 20px 10px;
+}
+.child4{
+    grid-area:child4 ;
+     border: solid rgb(117, 117, 117) 1px;
+    border-radius: 10px;
+        padding: 20px 10px;
+}
+.child5{
+    grid-area:child5 ;
+     border: solid rgb(124, 124, 124) 1px;
+    border-radius: 10px;
+        padding: 20px 10px;
+}
+.child6{
+    grid-area:child6 ;
+     border: solid rgb(112, 109, 109) 1px;
+    border-radius: 10px;
+        padding: 20px 10px;
+}
+.child7{
+    grid-area:child7 ;
+     border: solid rgb(146, 146, 146) 1px;
+    border-radius: 10px;
+    padding: 20px 10px;
+}
+.ch:hover{
+        transform: scale(1.1);
+}
+progress{
+    accent-color: red;
+    margin: 10px;
+}
+.div1{
+    display:flex;
+}
+.num{
+    color: red;
+}
+.div1 h5{
+    margin: 5px 20px;
+}
+.n{
+    display: flex;
+    justify-content: space-between;
+}
